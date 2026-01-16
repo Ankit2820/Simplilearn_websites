@@ -26,8 +26,6 @@ export default function Footer() {
               />
               <input
                 type="email"
-                name="email"
-                required
                 placeholder="Enter your work email to confirm your attendance"
                 className="w-full pl-10 pr-4 py-3 text-sm outline-none border border-gray-300 rounded-md"
               />
